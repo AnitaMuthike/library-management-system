@@ -1,0 +1,19 @@
+# --- Secrets ---
+.env
+# ---Python ---
+__pycache__/
+*.__pycache__
+.venv/
+venv/
+
+# --- Node / React ---
+node_modules/
+dist/
+
+# --- Django ---
+backend/media/
+*.sqlite3
+
+# --- Editor / OS ---
+.vscode/
+Thumbs.db
